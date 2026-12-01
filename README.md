@@ -705,7 +705,7 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🟡|[690. Employee Importance]()||||||
 |🔴|[691. Stickers to Spell W]()||||||
 |🟡|[692. Top K Frequent Word]()||||||
-|🟢|[693. Binary Number with ]()||||||
+|🟢|[693. Binary Number with ](693.cpp)|🟢 Dec 01, 2026|||||
 |🟡|[694. Number of Distinct ]()||||||
 |🟡|[695. Max Area of Island]()||||||
 |🟢|[696. Count Binary Substr]()||||||
