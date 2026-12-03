@@ -707,7 +707,7 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🟡|[692. Top K Frequent Word]()||||||
 |🟢|[693. Binary Number with ](693.cpp)|🟢 Dec 01, 2026|||||
 |🟡|[694. Number of Distinct ]()||||||
-|🟡|[695. Max Area of Island]()||||||
+|🟡|[695. Max Area of Island](695.cpp)|🟢 Dec 03, 2026|||||
 |🟢|[696. Count Binary Substr]()||||||
 |🟢|[697. Degree of an Array]()||||||
 |🟡|[698. Partition to K Equa]()||||||
