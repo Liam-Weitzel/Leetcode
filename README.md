@@ -1973,7 +1973,7 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🟡|[1958. Check if Move is L]()||||||
 |🟡|[1959. Minimum Total Spac]()||||||
 |🔴|[1960. Maximum Product of]()||||||
-|🟢|[1961. Check If String Is]()||||||
+|🟢|[1961. Check If String Is](1961.cpp)|🟢 Dec 19, 2026|||||
 |🟡|[1962. Remove Stones to M]()|🟢 Dec 28, 2022|||||
 |🟡|[1963. Minimum Number of ]()||||||
 |🔴|[1964. Find the Longest V]()|🔴 May 07, 2023|||||
