@@ -331,7 +331,7 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🟡|[316. Remove Duplicate Le]()||||||
 |🔴|[317. Shortest Distance f]()||||||
 |🟡|[318. Maximum Product of ]()||||||
-|🟡|[319. Bulb Switcher]()|🔴 Apr 27, 2023|||||
+|🟡|[319. Bulb Switcher](319.cpp)|🔴 Apr 27, 2023|🟢 Dec 24, 2026||||
 |🟡|[320. Generalized Abbrevi]()||||||
 |🔴|[321. Create Maximum Numb]()||||||
 |🟡|[322. Coin Change]()||||||
