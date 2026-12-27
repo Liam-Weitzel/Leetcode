@@ -2630,3 +2630,4 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🟡|[3871. Count Commas in Ra](3871.cpp)|🟢 Sep 09, 2026|||||
 |🟢|[3875. Construct Uniform ](3875.cpp)|🟢 Sep 02, 2026|||||
 |🟡|[3876. Construct Uniform ](3876.cpp)|🟢 Sep 03, 2026|||||
+|🟢|[3894. Traffic Signal Col](3894.cpp)|🟢 Dec 27, 2026|||||
