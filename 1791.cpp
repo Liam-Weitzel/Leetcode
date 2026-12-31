@@ -3,7 +3,7 @@
 #include <utility>
 #include <vector>
 
-class Solution { // Jun 27, 2024
+class SolutionOld { // Jun 27, 2024
 public:
   int findCenter(std::vector<std::vector<int>>& edges) {
     std::map<int, std::vector<int>> adjacencyMap;
@@ -21,6 +21,25 @@ public:
       }
     }
 
+    return res;
+  }
+};
+
+class Solution { // Dec 31, 2026
+public:
+  int findCenter(std::vector<std::vector<int>>& edges) {
+    std::map<int, int> connCount;
+    for(std::vector<int> i : edges) {
+      connCount[i[0]]++;
+      connCount[i[1]]++;
+    }
+    int res = -1;
+    for(std::pair<int, int> node : connCount) {
+      if(node.second == connCount.size()-1) {
+        res = node.first;
+        break;
+      }
+    }
     return res;
   }
 };

@@ -1803,7 +1803,7 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🔴|[1788. Maximize the Beaut]()||||||
 |🟢|[1789. Primary Department]()||||||
 |🟢|[1790. Check if One Strin]()||||||
-|🟢|[1791. Find Center of Sta](1791.cpp)|🟡 Jun 27, 2024|||||
+|🟢|[1791. Find Center of Sta](1791.cpp)|🟡 Jun 27, 2024|🟡 Dec 31, 2026||||
 |🟡|[1792. Maximum Average Pa]()|🔴 Sep 01, 2025|||||
 |🔴|[1793. Maximum Score of a]()|🔴 Oct 22, 2023|||||
 |🟡|[1794. Count Pairs of Equ]()||||||
