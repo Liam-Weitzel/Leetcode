@@ -290,7 +290,7 @@ New objective is doing all questions in neetcode 150 and increase contest rating
 |🟡|[275. H-Index II]()||||||
 |🟡|[276. Paint Fence]()||||||
 |🟡|[277. Find the Celebrity]()||||||
-|🟢|[278. First Bad Version]()|🟠 Oct 27, 2022|🟢 Nov 06, 2022||||
+|🟢|[278. First Bad Version](278.cpp)|🟠 Oct 27, 2022|🟢 Nov 06, 2022|🟢 Jan 01, 2027|||
 |🟡|[279. Perfect Squares]()|🟡 Feb 08, 2024|||||
 |🟡|[280. Wiggle Sort]()||||||
 |🟡|[281. Zigzag Iterator]()||||||
