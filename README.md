@@ -1804,7 +1804,7 @@
 |🔴|[1793. Maximum Score of a]()|🔴 Oct 22, 2023|||||
 |🟡|[1794. Count Pairs of Equ]()||||||
 |🟢|[1795. Rearrange Products]()||||||
-|🟢|[1796. Second Largest Dig]()||||||
+|🟢|[1796. Second Largest Dig](1796.cpp)|🟢 Jan 02, 2027|||||
 |🟡|[1797. Design Authenticat]()||||||
 |🟡|[1798. Maximum Number of ]()||||||
 |🔴|[1799. Maximize Score Aft]()|🔴 May 14, 2023|||||
